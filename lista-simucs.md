@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Lista SIMUCs
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint é responsável pela entrega de uma lista de unidades (SIMUCs) com suas informações básicas, localizações e status.
 

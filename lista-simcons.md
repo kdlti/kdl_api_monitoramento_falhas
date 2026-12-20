@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Lista SIMCONs
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint é responsável pela entrega de uma lista de concentradores (SIMCONs) com suas informações básicas e localizações.
 

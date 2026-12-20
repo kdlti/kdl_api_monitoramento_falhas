@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Substituir SIMUC
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint substitui um SIMUC antigo por um novo, preservando a posição (latitude/longitude), o tipo/setor e a etiqueta cadastrada. Internamente ele exclui o SIMUC antigo e inclui o novo reaproveitando os dados do antigo, usando o mesmo protocolo assíncrono de comando (fila `atualizacao`) já usado pelos endpoints `incluir-simuc`/`deletar-simuc`/`editar-simuc`.
 

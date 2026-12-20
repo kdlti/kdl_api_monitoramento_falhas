@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Incluir SIMUC
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint permite incluir uma nova unidade SIMUC no sistema, com funcionalidade opcional de etiquetas para cadastro automático de dados auxiliares.
 

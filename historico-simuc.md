@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Histórico SIMUC
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint permite consultar o histórico de peças SIMUC no sistema, retornando em JSON as leituras elétricas e dados de ambiente do período informado.
 

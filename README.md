@@ -22,6 +22,9 @@ Este repositório contém a documentação e exemplos de uso da **API de Integra
 ### Concentradores (SIMCON)
 - [Lista de SIMCONs](lista-simcons.md) - Lista todos os concentradores
 - [Detalhes do SIMCON](detalhes-simcon.md) - Informações detalhadas de um concentrador específico
+- [Incluir SIMCON](incluir-simcon.md) - Inclusão de novos concentradores SIMCON (com suporte a etiquetas)
+- [Editar SIMCON](editar-simcon.md) - Edição de coordenadas e etiqueta de concentradores SIMCON
+- [Deletar SIMCON](deletar-simcon.md) - Remoção de concentradores SIMCON (encerramento da etiqueta)
 
 ### Unidades (SIMUC)
 - [Lista de SIMUCs](lista-simucs.md) - Lista todas as unidades de controle
@@ -30,7 +33,7 @@ Este repositório contém a documentação e exemplos de uso da **API de Integra
 - [Incluir SIMUC](incluir-simuc.md) - Inclusão de novas unidades SIMUC (com suporte a etiquetas)
 - [Editar SIMUC](editar-simuc.md) - Edição de unidades SIMUC (com suporte a etiquetas)
 - [Deletar SIMUC](deletar-simuc.md) - Remoção de unidades SIMUC (tratamento de etiqueta no fluxo de exclusão)
-- [Substituir SIMUC](subsituir-simuc.md) - Substituição de unidades SIMUC.
+- [Substituir SIMUC](substituir-simuc.md) - Substituição de unidades SIMUC.
 - [Comandos SIMUC](comandos-simuc.md) - Execução de comandos em unidades SIMUC (único ou batch)
 
 ## Descrição
@@ -77,6 +80,9 @@ Consulte os arquivos de documentação para mais detalhes:
 ### Concentradores (SIMCON)
 - [Lista de SIMCONs](lista-simcons.md)
 - [Detalhes do SIMCON](detalhes-simcon.md)
+- [Incluir SIMCON](incluir-simcon.md)
+- [Editar SIMCON](editar-simcon.md)
+- [Deletar SIMCON](deletar-simcon.md)
 
 ### Unidades (SIMUC)
 - [Lista de SIMUCs](lista-simucs.md)

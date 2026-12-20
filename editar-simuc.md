@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Editar SIMUC
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint permite editar uma unidade SIMUC existente no sistema. A funcionalidade de etiquetas também está disponível durante a edição: pode atualizar ou cadastrar etiqueta associada após o sucesso da edição do SIMUC.
 
@@ -27,7 +27,7 @@ Authorization: Bearer <token>
 
 ### 🚀 **Lógica Inteligente**
 - Edição do SIMUC é sempre executada primeiro
-- Se campos de etiqueta forem fornecidos, o processamento de etiqueta só ocorre após sucesso da edição
+- Se campos de etiqueta forem fornecidos, o processamento de etiqueta só ocorretxt após sucesso da edição
 - Atualiza etiqueta existente quando aplicável, ou cadastra nova etiqueta
 - Em caso de falha no processamento da etiqueta, a edição do SIMUC permanece aplicada
 

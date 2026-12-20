@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Comandos SIMUC
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint permite executar comandos em unidades SIMUC de forma híbrida: execução direta para comandos únicos ou processamento em batch assíncrono para múltiplos comandos.
 

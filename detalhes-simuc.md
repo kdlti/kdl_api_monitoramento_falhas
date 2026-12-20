@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Detalhes SIMUC
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint é responsável pela entrega de informações detalhadas de uma unidade específica (SIMUC).
 

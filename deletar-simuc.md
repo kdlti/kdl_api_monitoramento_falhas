@@ -1,7 +1,7 @@
 # Api de Integração Sistema KDL - Deletar SIMUC
 
 ### KDL API REST
-*versão 0.0.3*
+*versão 1.0.0*
 
 Este endpoint permite remover (deletar) uma unidade SIMUC do sistema. A funcionalidade de etiquetas também é tratada no fluxo de exclusão: a etiqueta associada pode ser removida ou sinalizada conforme a operação.
 
